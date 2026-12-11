@@ -2,6 +2,9 @@ name: Deploy CI
 
 on: push
 
+permissions:
+  contents: read
+
 jobs:
   build:
 
